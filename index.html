@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dev-Venky</title>
+
+    
+       
+
+        
+
+</head>
+<body>
+
+       <!--<button onclick="
+
+        num = num +0;
+         console.log(num);
+         console.log(`Total ${num}`);
+        ">Total</button>
+        <button onclick="
+
+        num = num + 1;
+         console.log(num);
+        ">+1 </button>
+        <button onclick="
+
+        num = num + 2;
+         console.log(num);
+        ">+2</button>
+        <button onclick="
+
+        num = num + 3;
+         console.log(num);
+        ">+3 </button> --> 
+
+
+    
+
+        <button onclick="
+       computerChoice = Math.random()
+       if(computerChoice <= 1/3){
+        result = 'Rock';
+        winOrloose ='Tie';
+        ties++;
+     
+        }
+        else if (computerChoice >1/3 && computerChoice <= 2/3){
+            result = 'Paper';
+            winOrloose = 'You Loose';
+            looses++;   
+        }
+        else if (computerChoice > 2/3){
+            result = 'Scissers';
+            winOrloose = 'You Win';
+            wins++;
+        }
+        alert(`computer choose ${result} you  choose rock \n ${winOrloose}`);
+
+        ">Rock</button>
+    
+
+        <button onclick="
+       computerChoice = Math.random()
+       if(computerChoice <= 1/3){
+        result = 'Rock';
+        winOrloose ='You won';
+        wins++;
+     
+        }
+        else if (computerChoice >1/3 && computerChoice <= 2/3){
+            result = 'Paper';
+            winOrloose = 'Tie';
+            ties++;
+        }
+        else if (computerChoice > 2/3){
+            result = 'Scissers';
+            winOrloose = 'You Loose';
+            looses++;
+        }
+        alert(`computer choose ${result} you  choose paper \n ${winOrloose}`);
+
+        ">Paper</button>
+    
+
+        <button onclick="
+       computerChoice = Math.random()
+       if(computerChoice <= 1/3){
+        result = 'Rock';
+        winOrloose ='You Loose';
+        looses++;
+     
+        }
+        else if (computerChoice >1/3 && computerChoice <= 2/3){
+            result = 'Paper';
+            winOrloose = 'You Win';
+            wins++;   
+        }
+        else if (computerChoice > 2/3){
+            result = 'Scissers';
+            winOrloose = 'Tie';
+            ties++;
+        }
+        alert(`computer choose ${result} you  choose Scissers \n ${winOrloose}`);
+
+        ">Scissers</button>
+
+        <button onclick="
+        alert(`\n Wins : ${wins}\n Looses :${looses} \n Ties : ${ties}`)
+        
+        "
+        >Rusult</button>
+       
+
+
+        
+</body>
+<script>
+    let num = 0;
+    let computerChoice = 0;
+    let result = '';
+    let winOrloose ='';
+    let wins = 0;
+    let looses = 0;
+    let ties = 0;
+    
+</script>
+
+
+</html>
